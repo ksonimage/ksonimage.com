@@ -7,6 +7,8 @@ gallery:
 - "/images/works/2003-the-third-tongue/2003-the-third-tongue_02.jpg"
 - "/images/works/2003-the-third-tongue/2003-the-third-tongue_03.jpg"
 - "/images/works/2003-the-third-tongue/2003-the-third-tongue_04.jpg"
+- "/images/works/2003-the-third-tongue/2026-the-square-and-the-cross-installation-23.jpg"
+- "/images/works/2003-the-third-tongue/2026-the-square-and-the-cross-installation-24.jpg"
 ---
 
 ### SYNOPSIS

@@ -29,9 +29,13 @@ etc:
   - "Opening hours during the exhibitions Tuesday – Friday 2-6 pm Saturday – Sunday 11 am – 6 pm Closed on Monday Public holidays 11 am – 6 pm"
 image: "/images/posts/2026-the-square-and-the-cross.jpg"
 gallery:
-  - "/images/works/2026-the-holy-city/2026-the-holy-city-01.jpg"
-  - "/images/works/2026-the-holy-city/2026-the-holy-city-02.jpg"
-  - "/images/works/2026-the-holy-city/2026-the-holy-city-03.jpg"
+  - "/images/works/2024-a-porait-of-citizek-k/2026-the-square-and-the-cross-installation-14.jpg"
+  - "/images/works/2024-a-porait-of-citizek-k/2026-the-square-and-the-cross-installation-19.jpg"
+  - "/images/works/2026-the-holy-city/2026-the-square-and-the-cross-installation-26.jpg"
+  - "/images/works/2025-exilandscape/2026-the-square-and-the-cross-installation-25.jpg"
+  - "/images/works/2008-research/2026-the-square-and-the-cross-installation-22.jpg"
+  - "/images/works/2017-on-contradiction/2026-the-square-and-the-cross-installation-27.jpg"
+  - "/images/works/2003-the-third-tongue/2026-the-square-and-the-cross-installation-23.jpg"
 draft: false
 ---
 

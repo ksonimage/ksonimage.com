@@ -4,6 +4,8 @@ date: 2019-12-31
 info: "2015-2017, HD 비디오설치(2-채널), 가변크기, 컬러, 사운드, 8:15"
 vimeoId: "1203619288"
 gallery: 
+- "/images/works/2017-on-contradiction/2026-the-square-and-the-cross-installation-27.jpg"
+- "/images/works/2017-on-contradiction/2026-the-square-and-the-cross-installation-28.jpg"
 - "/images/works/2017-on-contradiction/2017-on-contradiction-1.jpg"
 - "/images/works/2017-on-contradiction/2017-on-contradiction-2.jpg"
 - "/images/works/2017-on-contradiction/2017-on-contradiction-3.jpg"

@@ -4,11 +4,11 @@ info: "2023-2024, 5채널 비디오 설치, HD, 컬러, 사운드, 39분"
 date: 2023-12-10
 vimeoId: "1203619348"
 gallery: 
-- "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-01.jpg"
+- "/images/works/2024-a-porait-of-citizek-k/2026-the-square-and-the-cross-installation-14.jpg"
+- "/images/works/2024-a-porait-of-citizek-k/2026-the-square-and-the-cross-installation-19.jpg"
 - "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-02.jpg"
 - "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-03.jpg"
 - "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-04.jpg"
-- "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-05.jpg"
 - "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-06.jpg"
 - "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-07.jpg"
 - "/images/works/2024-a-porait-of-citizek-k/2024-a-porait-of-citizek-k-08.jpg"

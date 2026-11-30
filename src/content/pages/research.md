@@ -4,6 +4,8 @@ date: 2019-12-31
 info: "2008, HD, 드라마/코미디, 컬러, 사운드, 20:00"
 vimeoId: "1203619244"
 gallery: 
+- "/images/works/2008-research/2026-the-square-and-the-cross-installation-22.jpg"
+- "/images/works/2008-research/2026-the-square-and-the-cross-installation-21.jpg"
 - "/images/works/2008-research/2008-research_01.jpg"
 - "/images/works/2008-research/2008-research_02.jpg"
 - "/images/works/2008-research/2008-research_03.jpg"

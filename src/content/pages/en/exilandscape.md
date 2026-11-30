@@ -5,14 +5,14 @@ layout: "works"
 date: 2024-11-12
 vimeoId: "1203619364"
 gallery: 
-- "/images/works/2025-exilandscape/2025-exilandscape-01.jpg"
-- "/images/works/2025-exilandscape/2025-exilandscape-02.jpg"
-- "/images/works/2025-exilandscape/2025-exilandscape-03.jpg"
 - "/images/works/2025-exilandscape/2025-exilandscape-04.jpg"
-- "/images/works/2025-exilandscape/2025-exilandscape-05.jpg"
 - "/images/works/2025-exilandscape/2025-exilandscape-06.jpg"
 - "/images/works/2025-exilandscape/2025-exilandscape-07.jpg"
 - "/images/works/2025-exilandscape/2025-exilandscape-08.jpg"
+- "/images/works/2025-exilandscape/2025-exilandscape-installation-1.jpg"
+- "/images/works/2025-exilandscape/2025-exilandscape-installation-3.jpg"
+- "/images/works/2025-exilandscape/2025-exilandscape-installation-6.jpg"
+- "/images/works/2025-exilandscape/2025-exilandscape-installation-7.jpg"
 ---
 
 ### SYNOPSIS
