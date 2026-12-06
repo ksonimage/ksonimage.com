@@ -1,6 +1,6 @@
 ---
 title: "손광주"
-meta_title: "Kwang-Ju Son"
+meta_title: ""
 description: "손광주, Kwang-Ju Son, K.Son+Image, CV, 작가소개, 전시, 상영/영화제, 커미션, 작품소장, 레지던시"
 image: ""
 draft: false

@@ -1,7 +1,7 @@
 ---
 title: "KWANG–JU SON"
-meta_title: "K.Son+Image"
-description: "CV, About K.Son"
+meta_title: ""
+description: "Kwang-Ju Son, CV, K.Son+Image, Exhibitions, Screenings, Grants & Fellowships, Commissions, Collections"
 image: ""
 draft: false
 date: 2020-01-01
