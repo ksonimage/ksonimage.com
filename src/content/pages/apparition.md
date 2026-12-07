@@ -1,5 +1,5 @@
 ---
-title: "APPARITION"
+title: "Apparition"
 info: "2007, 실험/다큐멘터리, DV, 컬러, 사운드, 10:30"
 layout: "works"
 date: 2019-12-31

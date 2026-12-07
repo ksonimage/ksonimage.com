@@ -1,5 +1,5 @@
 ---
-title: "Romeo and Juliet"
+title: "ROMEO AND JULIET"
 date: 2022-02-08
 info: "2019, Drama/Comedy, HD, Color, Sound, 25:00"
 vimeoId: "1203619325"

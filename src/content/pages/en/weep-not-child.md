@@ -1,5 +1,5 @@
 ---
-title: "Weep Not, Child"
+title: "WEEP NOT, CHILD"
 date: 2025-08-18
 info: "2025-2026, Experimental, 4K, Color, Sound, 6:00"
 vimeoId: "1203619363"

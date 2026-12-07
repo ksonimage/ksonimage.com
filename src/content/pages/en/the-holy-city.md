@@ -1,5 +1,5 @@
 ---
-title: "The Holy City"
+title: "THE HOLY CITY"
 info: "2026, 4-channel video isntallation, 4K, Color/B&W, Sound, 40:00"
 layout: "works"
 date: 2026-10-12

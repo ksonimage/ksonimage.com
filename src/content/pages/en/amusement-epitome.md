@@ -1,5 +1,5 @@
 ---
-title: "Amusement Epitome"
+title: "AMUSEMENT EPITOME"
 info: "2006, EXP/DOC, DV, Color, Sound, 02:46"
 layout: "works"
 date: 2019-12-31
